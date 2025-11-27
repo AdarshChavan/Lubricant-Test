@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="1" parallel="tests" name="ProductClass(failed)">
+    <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="TestClass.ProductTestClass">
+        <methods>
+          <include name="SelectGroup"/>
+          <include name="SetupSoftassert"/>
+          <include name="InitializePageObject"/>
+          <include name="SelectType"/>
+          <include name="SelectUnit"/>
+          <include name="GetAssertionmessages"/>
+          <include name="ClickOnAddButton"/>
+          <include name="SelectMaker"/>
+          <include name="SelectCategory"/>
+          <include name="SelectStatus"/>
+          <include name="Readdata"/>
+          <include name="BrowserSetup"/>
+        </methods>
+      </class> <!-- TestClass.ProductTestClass -->
+    </classes>
+  </test> <!-- ProductClass(failed) -->
+</suite> <!-- Failed suite [Suite] -->
